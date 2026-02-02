@@ -49,6 +49,9 @@ public class BookService {
 
     // Xóa sách theo id
     public void deleteBook(int id) {
+        System.out.println("Service: Xóa sách ID = " + id);
+        System.out.println("Số sách trước khi xóa: " + books.size());
         books.removeIf(book -> book.getId() == id);
+        System.out.println("Số sách sau khi xóa: " + books.size());
     }
 }
